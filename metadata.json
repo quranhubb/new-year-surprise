@@ -1,0 +1,6 @@
+{
+  "name": "Keepsake 2027 — Bestie New Year Gift",
+  "description": "A handcrafted interactive New Year 2027 keepsake scrapbook, 12-month surprise envelopes, compliment wish jar, floating lantern sky, and wax-sealed secret letter made to send to your bestie.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
